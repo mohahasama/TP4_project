@@ -1,0 +1,13 @@
+Month,Product_A,Product_B,Product_C,Product_D,Total_Sales,Average_Sales,MoM_Growth,Quarter,Max_Sales_Product,Min_Sales_Product
+Jan,96,41,25,46,208,52.0,,Q1,Product_A,Product_C
+Feb,84,45,37,45,211,52.75,1.4423076923076872,Q1,Product_A,Product_C
+Mar,84,60,35,14,193,48.25,-8.530805687203792,Q1,Product_A,Product_D
+Apr,70,60,30,15,175,43.75,-9.32642487046632,Q2,Product_A,Product_D
+May,73,34,35,22,164,41.0,-6.285714285714283,Q2,Product_A,Product_D
+Jun,100,51,49,45,245,61.25,49.390243902439025,Q2,Product_A,Product_D
+Jul,55,55,42,10,162,40.5,-33.877551020408156,Q3,Product_A,Product_D
+Aug,69,33,41,31,174,43.5,7.407407407407418,Q3,Product_A,Product_D
+Sep,66,50,32,48,196,49.0,12.643678160919535,Q3,Product_A,Product_C
+Oct,87,76,50,46,259,64.75,32.14285714285714,Q4,Product_A,Product_D
+Nov,75,33,30,39,177,44.25,-31.660231660231663,Q4,Product_A,Product_C
+Dec,78,48,37,20,183,45.75,3.3898305084745672,Q4,Product_A,Product_D
